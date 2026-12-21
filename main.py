@@ -1,2 +1,2 @@
-print("Git - pierwszy projekt")
+print("Kalkulator")
 print(2 + 3)
