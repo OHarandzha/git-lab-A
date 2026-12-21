@@ -1,2 +1,2 @@
-print("Kalkulator")
+print("Odejmowanie")
 print(2 + 3)
